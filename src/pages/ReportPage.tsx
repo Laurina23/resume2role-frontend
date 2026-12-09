@@ -107,11 +107,6 @@ function ReportPage() {
   const createdAt =
     new Date().toLocaleString()
 
-  const accuracy = Math.min(
-    100,
-    Math.round(score * 10)
-  )
-
   const avatarUrl =
     user?.avatarUrl ||
     'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80'
