@@ -5,7 +5,7 @@ import { useAuth } from '../context/AuthContext'
 
 const navItems = [
   { label: 'Dashboard', path: '/dashboard' },
-  { label: 'MOC Interview', path: '/interview/setup', hideForAdmin: true },
+  { label: 'Mock Interview', path: '/interview/setup', hideForAdmin: true },
   { label: 'Interview Prep', path: '/preparation' },
   { label: 'Profile', path: '/profile' },
 ]

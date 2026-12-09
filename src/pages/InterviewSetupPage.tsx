@@ -278,7 +278,7 @@ function InterviewSetupPage() {
           <GlassCard className="flex h-full flex-col space-y-6 p-8">
             <div className="space-y-1">
               <h2 className="text-xl font-semibold text-[#C7B8FF]">
-                Standard MOC
+                Standard Mock
                 Interview
               </h2>
 

@@ -45,7 +45,7 @@ function LandingPage() {
 
         <GlassCard className="text-center py-16">
           <h1 className="text-5xl font-bold md:text-6xl bg-linear-to-r from-white to-white/60 bg-clip-text text-transparent leading-tight">
-            Practice job interviews <br /> with AI confidence
+            Prepare for your dream job with <br /> AI-powered interview practice
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-white/60 leading-relaxed">
             Master your next interview with Resume2Role. Get real-time AI feedback, personalized coaching, and data-driven insights to land your dream job.

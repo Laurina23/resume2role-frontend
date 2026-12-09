@@ -1,3 +1,4 @@
+
 import type { FormEvent } from 'react'
 import { useEffect, useState } from 'react'
 
@@ -246,52 +247,37 @@ function AuthPage({
             </label>
           ) : null}
 
-          {mode === 'forgot' ? (
-            <p className="text-sm text-gray-300">
-              Password reset support will
-              be added later.
-            </p>
-          ) : (
-            <button
-              type="button"
-              className="text-sm text-[#C7B8FF]"
-              onClick={() =>
-                setMode('forgot')
-              }
-            >
-              Forgot Password?
-            </button>
-          )}
+          <div className="flex items-center justify-between">
+            {mode === 'forgot' ? (
+              <span />
+            ) : (
+              <button
+                type="button"
+                className="text-sm text-[#C7B8FF]"
+                onClick={() =>
+                  setMode('forgot')
+                }
+              >
+                Forgot Password?
+              </button>
+            )}
 
-          <PrimaryButton type="submit">
-            {loading
-              ? 'Please wait...'
-              : mode === 'signup'
-                ? 'Create account'
-                : mode === 'forgot'
-                  ? 'Send reset link'
-                  : 'Sign in'}
-          </PrimaryButton>
+            <PrimaryButton type="submit">
+              {loading
+                ? 'Please wait...'
+                : mode === 'signup'
+                  ? 'Create account'
+                  : mode === 'forgot'
+                    ? 'Send reset link'
+                    : 'Sign in'}
+            </PrimaryButton>
+          </div>
 
           {message ? (
             <p className="text-center text-sm text-gray-300">
               {message}
             </p>
           ) : null}
-
-          <div className="space-y-3">
-            <p className="text-center text-xs uppercase tracking-[0.2em] text-gray-500">
-              Social Login
-            </p>
-
-            <PrimaryButton
-              type="button"
-              variant="secondary"
-              disabled
-            >
-              Google Login Coming Soon
-            </PrimaryButton>
-          </div>
 
           {mode === 'forgot' ? (
             <button
